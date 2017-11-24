@@ -11,5 +11,7 @@ lenuage est une application web qui permet d'agréger des informations provenant
 lenuage peut fournir des données à des objets connectés très variés. Par exemple, voici deux versions d'une horloge connectée appelée laboîte qui permet d'afficher les données envoyées par lenuage : 
 
 ![laboîte classic](https://raw.githubusercontent.com/laboiteproject/lenuage/tiles_improvements/docs/images/laboite-classic-2.jpg)
-![laboîte maker](https://raw.githubusercontent.com/laboiteproject/lenuage/tiles_improvements/docs/images/laboite-maker.jpg)
 
+***
+
+![laboîte maker](https://raw.githubusercontent.com/laboiteproject/lenuage/tiles_improvements/docs/images/laboite-maker.jpg)
