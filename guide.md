@@ -15,10 +15,7 @@ Une fois que votre boîte existe sur le serveur *lenuage*, nous allons pouvoir l
 3. Pour l'exemple, nous choisirons les deux apps suivantes : **Temps** et **Message** ![Étape 6](https://raw.githubusercontent.com/laboiteproject/lenuage/documentation/docs/images/step_6.png)
 4. Pour chacune des apps que vous configurez, vous devrez indiquer vos préférences comme dans l'app **Message** où vous devrez indiquer un message court : ![Étape 7](https://raw.githubusercontent.com/laboiteproject/lenuage/documentation/docs/images/step_7.png)
 5. Une fois vos deux apps créées, vous pouvez cliquer sur "Configurer votre boîte" pour que celles-ci apparaissent sur votre boîte. Vous noterez que vous disposez d'un simulateur sur cette page qui pour l'instant n'affiche pas grand chose ![Étape 8](https://raw.githubusercontent.com/laboiteproject/lenuage/documentation/docs/images/step_8.png)
-6. Cliquez ensuite sur le bouton "Éditer" en forme de crayon pour arriver sur le configurateur de tuile. Suivez les instructions présentes sur cette page pour placer les deux apps l'une en dessous de l'autre : 
-
-<img src="https://raw.githubusercontent.com/laboiteproject/lenuage/documentation/docs/images/step_9.gif" alt="Étape 9" width="540">
-
+6. Cliquez ensuite sur le bouton "Éditer" en forme de crayon pour arriver sur le configurateur de tuile. Suivez les instructions présentes sur cette page pour placer les deux apps l'une en dessous de l'autre : <img src="https://raw.githubusercontent.com/laboiteproject/lenuage/documentation/docs/images/step_9.gif" alt="Étape 9" width="540">
 7. Voilà pour votre première tuile, répétez maintenant les étapes à partir de l'étape 2 pour ajouter plusieurs tuiles à votre boîte.
 
 ---
