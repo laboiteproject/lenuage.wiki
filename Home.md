@@ -12,9 +12,13 @@ lenuage peut fournir des données à des objets connectés très variés. Par ex
 
 ![laboîte classic](https://raw.githubusercontent.com/laboiteproject/lenuage/documentation/docs/images/laboite-classic-2.jpg)
 
+*Photo de [laboîte](laboîte-classic) dans sa version classic*
+
 ***
 
 ![laboîte maker](https://raw.githubusercontent.com/laboiteproject/lenuage/documentation/docs/images/laboite-maker.jpg)
+
+*Photo de [laboîte](laboîte-maker) dans sa version maker*
 
 ## Comment connecter un objet au nuage ?
 Le guide pour la création d'un compte et la connexion d'un objet se trouve sur le [guide](Guide) !
