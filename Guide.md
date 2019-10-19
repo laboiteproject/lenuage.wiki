@@ -1,8 +1,8 @@
 # Guide rapide
-Vous souhaitez raccorder un objet au nuage, chouette !
+Vous souhaitez raccorder une boîte au nuage, chouette !
 Les étapes ci-dessous vous permettront de raccorder un objet en moins de 5 minutes : 
 # Création d'une boîte
-1. Créer un compte sur lenuage [ici](http://lenuage.redgick.com/) et renseignez le formulaire qui devrait ressembler à ceci : Après avoir créé un compte, cliquez sur "Mes boîtes" en haut à droite puis cliquez sur "Ajoutez une boîte" ![Étape 1](https://raw.githubusercontent.com/laboiteproject/lenuage/documentation/docs/images/step_1.png)
+1. Créer un compte sur lenuage [ici](https://lenuage.io/) et renseignez le formulaire qui devrait ressembler à ceci : Après avoir créé un compte, cliquez sur "Mes boîtes" en haut à droite puis cliquez sur "Ajoutez une boîte" ![Étape 1](https://raw.githubusercontent.com/laboiteproject/lenuage/documentation/docs/images/step_1.png)
 2. Indiquez ensuite un nom pour votre boîte et cliquez sur "Créer" ![Étape 2](https://raw.githubusercontent.com/laboiteproject/lenuage/documentation/docs/images/step_2.png)
 3. Une fois créé, vous pouvez copier-coller la clé d'API de votre boîte. La clé d'API est générée de manière aléatoire et identifie de manière unique votre boîte. Copiez cette clé en sélectionnant tous les caractères puis `Ctrl+c` (vous aurez besoin de cette clé d'API pour configurer votre boîte dans la section <a href="#boite-setup">Configurer votre boîte</a>)![Étape 3](https://raw.githubusercontent.com/laboiteproject/lenuage/documentation/docs/images/step_3.png)
 
